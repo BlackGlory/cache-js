@@ -69,5 +69,9 @@
     "extra-native-websocket": "^0.5.2",
     "extra-websocket": "^0.5.3",
     "ws": "^8.21.0"
+  },
+  "allowScripts": {
+    "esbuild": true,
+    "husky": true
   }
 }
